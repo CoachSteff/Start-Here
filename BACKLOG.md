@@ -1,7 +1,7 @@
 ---
 title: Backlog — Start-Here
 project: Start-Here
-next_id: 2
+next_id: 3
 last_groomed: 2026-12-15
 ---
 
@@ -14,6 +14,13 @@ last_groomed: 2026-12-15
 ## Blocked
 
 ## Done
+### B-002 Link the ai-adoption playbook website  `P3`
+- Added: 2026-12-15 · source: Steff switched on GitHub Pages for ai-adoption (session 261215-proud-comet)
+- Done when:
+  1. The ai-adoption entry links https://coachsteff.github.io/ai-adoption/, which answers 200.
+- Done: 2026-12-15 · evidence: link added; the site answered 200 with the playbook title.
+- Released: v1.1.1
+
 ### B-001 Align Start Here with the go-public standard and list every public repo  `P1`
 - Added: 2026-12-15 · source: Steff, public-repo alignment session 261215-proud-comet
 - Done when:

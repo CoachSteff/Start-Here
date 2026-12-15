@@ -6,6 +6,12 @@ Each line ends with its backlog item.
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-15
+
+### Added
+
+- A link to the ai-adoption playbook website (B-002).
+
 ## [1.1.0] - 2026-12-15
 
 ### Added
@@ -32,6 +38,7 @@ Each line ends with its backlog item.
 - The Start Here page: who Steff is, the coachsteff.live learning space, and a guide to the public skills, templates,
   frameworks and tools.
 
-[Unreleased]: https://github.com/CoachSteff/Start-Here/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/CoachSteff/Start-Here/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/CoachSteff/Start-Here/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/CoachSteff/Start-Here/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/CoachSteff/Start-Here/releases/tag/v1.0.0

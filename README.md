@@ -124,7 +124,8 @@ answer.
 
 ### [ai-adoption](https://github.com/CoachSteff/ai-adoption)
 An open playbook for AI adoption in European organisations, with people at the centre: a five-phase adoption
-approach, checklists per role, and the EU AI Act, NIS2 and GDPR in plain terms. Published as a small website.
+approach, checklists per role, and the EU AI Act, NIS2 and GDPR in plain terms. Read it as a website at
+[coachsteff.github.io/ai-adoption](https://coachsteff.github.io/ai-adoption/).
 
 **When to use it:** you lead or support AI adoption in a team or company and want a structure to start from.
 
